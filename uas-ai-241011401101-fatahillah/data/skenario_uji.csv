@@ -1,0 +1,9 @@
+kode,jarak,beban,keterangan,harapan
+S1,300,2,Oli baru diganti dan pemakaian ringan,Oli Masih Aman
+S2,1000,4,Jarak cukup rendah dengan beban ringan-sedang,Oli Masih Aman
+S3,1500,5,Jarak dan beban di titik tengah,Jadwalkan Ganti Oli
+S4,800,9,Jarak rendah tetapi beban sangat berat,Jadwalkan Ganti Oli
+S5,2800,9,Jarak tinggi dan beban sangat berat,Ganti Oli Sekarang
+S6,2000,7,Jarak cukup tinggi dengan beban sedang-berat,Jadwalkan Ganti Oli
+S7,2200,1,Jarak cukup tinggi tetapi beban sangat ringan,Jadwalkan Ganti Oli
+S8,abc,15,Input tidak valid (bukan angka dan di luar rentang),Pesan kesalahan validasi
